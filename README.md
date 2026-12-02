@@ -18,7 +18,7 @@ I'm interested in networking, software development, Internet of Things (IoT), cl
 
 **Programming Languages**
 
-- C, C++, Python, Dart
+- C, C++, Python, Dart, Go
 
 **Networking**
 
