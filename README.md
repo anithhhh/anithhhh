@@ -62,24 +62,6 @@ My Final Year Project focuses on detecting potential child-left-in-vehicle situa
 
 [View ChildGuard Repository](https://github.com/anithhhh/ChildGuard-IoT)
 
-## 💼 Internship Availability
-
-**February 2027 – August 2027**
-
-Open to internship opportunities in:
-
-- Network Engineering
-- Software Development
-- IT Operations
-- System Administration
-- Cloud Technologies
-- Technical Support
-
-## 📫 Let's Connect
-
-I'm always interested in learning new technologies, collaborating on projects and connecting with professionals in the technology industry.
-
----
 
 *Learning, building and improving one project at a time.*
 <!--
